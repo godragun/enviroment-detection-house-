@@ -1,6 +1,8 @@
+![the envirovent house](https://raw.githubusercontent.com/godragun/enviroment-detection-house-/0e0ceb2acffff3d4e66a01afbbaf66c8a9736265/enviromenthouse.jpeg)
+
 # ESP32 Smart Pollution Monitor with AI Chat Bot
 
-A comprehensive IoT-based environmental monitoring system that tracks air quality, detects dangerous gas levels, and provides real-time safety insights through an interactive web interface powered by AI.
+A comprehensive IoT-based environmental monitoring system that tracks air quality, detects dangerous gas levels, and provides real-time safety insights through an interactive web interface powered by [...] 
 
 ## 🌟 Features
 
@@ -273,4 +275,3 @@ For issues, questions, or contributions:
 ---
 
 **Stay Safe!** This system is designed to help monitor air quality, but always follow proper safety procedures and consult professionals for critical safety applications.
-
